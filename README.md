@@ -18,9 +18,7 @@
 - Dart
 - REST API
 - TheMealDB API
-
-# MIS Lab 2 – Recipe App
-
+  
 ## Изглед на апликацијата
 
 ### 1. Почетен екран
